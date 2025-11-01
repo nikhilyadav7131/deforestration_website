@@ -1,0 +1,10 @@
+# Python Project for Beginners - Requirements
+# This project uses only Python standard library
+# No external packages are required!
+
+# Python version required: 3.6 or higher
+
+# If you want to add additional packages for future enhancements, list them here:
+# Example:
+# requests==2.31.0
+# beautifulsoup4==4.12.2
